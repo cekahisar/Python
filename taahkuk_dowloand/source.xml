@@ -1,0 +1,1369 @@
+
+
+
+
+
+
+
+
+<SERVICERESULT>
+	<TOKEN>0b9f5ed71a7f6eb12e569940a3cb12d120069325571f01d814ddfaf8e8256d425779e0ceeba42cae58b53cc13b782454a29fc9b2ce8bca8ec54d87e320b960b7</TOKEN>
+	<SERVERERROR></SERVERERROR>
+	<EYEKSERROR></EYEKSERROR>	
+	<HTMLCONTENT>
+        
+            
+
+
+
+
+
+
+
+
+
+<form>
+    <table align="center">
+        <colgroup>
+            <col width="800"/>
+        </colgroup>
+        <tr>
+            <td align="center"><font color="#109310">(*)<b>Vergi Kimlik Numarası kolonunda bulunan mükelllef Ad Soyad / Unvan bilgisi Vergi Dairesi kayıtlarındaki bilgidir. Onaylayacağınız beyannamenin doğru mükellef için gönderildiğinden emin olunuz.</b></font></td>
+        </tr>
+    </table>
+
+    <table align="center">
+        <colgroup>
+            <col width="900"/>
+        </colgroup>
+        
+            <tr>
+                <td align="center">(*)<b>Bildirgeleriniz işleme alınmaktadır. Son durumu görüntülemek için lütfen yandaki yenile butonuna basınız.</b></td>
+                <td align="center" style="width: 17px">
+                    <img src="images/refresh.jpg" title="Beyanname Detayı" style="cursor:pointer" onclick="beyannameSGKBildirimleriGoster('10mwxliqyg143l', false)"/>
+                </td>
+            </tr>
+        
+        <tr>
+            <td align="center">(*)<b>Bu sayfadaki tahakkukları indirmek için lütfen yandaki indir butonuna basınız.</b></td>
+            <td align="center" style="width: 17px">
+                <img src="images/multiDownload.png" title="Tahakkukları (PDF) İndir" style="cursor:pointer" onclick="sgkTopluTahakkukGoruntule('10mwxliqyg143l', '1fmwxlebnl1xdn;1fmwxlebnl1xdq;1fmwxlebnl1xdt;1fmwxlebnl1xdx;1fmwxlebnl1xdz;1fmwxlebnl1xe2;1fmwxlebnl1xe4;1fmwxlebnl1xe9;1fmwxlebnl1xec;1fmwxlebnl1xee;1fmwxlebnl1xei;1fmwxlebnl1xel;1fmwxlebnl1xen;1fmwxlebnl1xeq;1fmwxlebnl1xes;1fmwxlebnl1xeu;1fmwxlebnl1xez;1fmwxlebnl1xf1;1fmwxlebnl1xf3;1fmwxlebnl1xf5;1fmwxlebnl1xf7;1fmwxlebnl1xf9;1fmwxlebnl1xfd;1fmwxlebnl1xfh;1fmwxlebnl1xfk;1fmwxlebnl1xfm;1fmwxlebnl1xfp;1fmwxlebnl1xfr;1fmwxlebnl1xft;1fmwxlebnl1xfw;1fmwxlebnl1xfy', false, false)"/>
+            </td>
+        </tr>
+        <tr>
+            <td align="center">(*)<b>Bu sayfadaki beyannameye ait mesajları indirmek için lütfen yandaki indir butonuna basınız.</b></td>
+            <td align="center" style="width: 17px">
+                <img src="images/mesajDownload.png" title="Beyanname Mesajlarını(EXCEL) İndir" style="cursor:pointer" onclick="sgkTopluBeyannameMesajGoruntule('10mwxliqyg143l', false, false)"/>
+            </td>
+        </tr>
+    </table>
+
+    <table>
+        <colgroup>
+            <col width="1"/>
+        </colgroup>
+        
+            
+            <tr>
+                <td align="left" style="width: 1px">
+                    <img src="images/onayIptal.jpg" title="Paket Onay İsteği Gönder" style="cursor:pointer" onclick="sgkManuelTahakkukOnay('10mwxliqyg143l')"/>
+                </td>
+                <td align="left"><b>Paket onay isteği göndermek için tıklayınız.</b></td>
+            </tr>
+            
+        
+    </table>
+    <center>
+        <table>
+            <tr>
+                <td><input title="İlk Sayfa" type=button value="|<<"  onclick="digerSayfayaGecis(this.form,'firstPage',2,2,'cmd=THKESASBILGISGKMESAJLARI&beyannameOid=10mwxliqyg143l&')" /></td>
+                <td><input title="Önceki Sayfa" type=button value="<<"  onclick="digerSayfayaGecis(this.form,'previousPage',2,2,'cmd=THKESASBILGISGKMESAJLARI&beyannameOid=10mwxliqyg143l&')" /></td>
+                <td><b><font size="2">51 - 81 / 81</font></b></td>
+                <td><input title="Sonraki Sayfa" type=button
+                           value=">>"  disabled="disabled" /></td>
+                <td><input title="Son Sayfa" type=button
+                           value=">>|"  disabled="disabled" /></td>
+            </tr>
+        </table>
+
+
+        <table cellspacing=1 width="100%" id="tahakkukTable">
+            <colgroup>
+                <col width="100"/><col width="300"/><col width="100"/><col width="100"/>
+            </colgroup>
+            <tr>
+                <th class="bslkK">Vergilendirme Dönemi</th>
+                <th class="bslkK">Açıklama</th>
+                <th class="bslkK">Vergi Tahakkuku Durumu</th>
+                <th class="bslkK" align="left">
+                    <table>
+                        <tr>
+                            <td align="center" style="width:17px"><img src="images/ico_msg.gif"></td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                        </tr>
+                    </table>
+                </th>
+            </tr>
+
+            <script type="text/javascript">var beyannameTipleri = [];</script>
+
+            
+
+            <tr id="row1fmwxlebnl1xdn" class="blKG" title="SGK Bildirimleri Listesi">
+                <td align="center">10/2026-10/2026 </td>
+                <td align="left">Asıl, TÜM SİG.KOLLARI/YABNC UYR, 05510-Say.Kan.MYO, 10 / 2026, 01011075064061000, Yasal süresinde verilme</td>
+                <td>
+                    <table>
+                        <tr>
+                            <td id="durumDetay1fmwxlebnl1xdn">
+                                
+                                <img src="images/ok.gif"/>
+                                &nbsp;Onaylandı
+                            </td>
+                            <td id="durumGuncelle1fmwxlebnl1xdn" align="center" style="width:17px">
+                                
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+
+                <td>
+                    <table>
+                        <tr>
+                            <td align="center" style="width:17px">
+                                
+                            </td>
+                            
+                            
+                            <td align="center" id="sgkthkPDF1fmwxlebnl1xdn" style="width:17px">
+                                <img src="images/pdf_s.gif" title="Tahakkuku PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkTahakkukGoruntule('10mwxliqyg143l','1fmwxlebnl1xdn',false,false)"/>
+                            </td>
+                            <td align="center" id="sgkhzmtPDF1fmwxlebnl1xdn" style="width:17px">
+                                <img src="images/pdf_h.gif" title="Hizmet Dökümünü PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkHizmetGoruntule('10mwxliqyg143l','1fmwxlebnl1xdn',false,false)"/>
+                            </td>
+                            
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            
+
+            <tr id="row1fmwxlebnl1xdq" class="blAG" title="SGK Bildirimleri Listesi">
+                <td align="center">10/2026-10/2026 </td>
+                <td align="left">Asıl, SOS.GÜV.DES PRİM BİLDİRGE, Kanun türü yoktur, 10 / 2026, 01011112606038000, Yasal süresinde verilme</td>
+                <td>
+                    <table>
+                        <tr>
+                            <td id="durumDetay1fmwxlebnl1xdq">
+                                
+                                <img src="images/ok.gif"/>
+                                &nbsp;Onaylandı
+                            </td>
+                            <td id="durumGuncelle1fmwxlebnl1xdq" align="center" style="width:17px">
+                                
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+
+                <td>
+                    <table>
+                        <tr>
+                            <td align="center" style="width:17px">
+                                
+                            </td>
+                            
+                            
+                            <td align="center" id="sgkthkPDF1fmwxlebnl1xdq" style="width:17px">
+                                <img src="images/pdf_s.gif" title="Tahakkuku PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkTahakkukGoruntule('10mwxliqyg143l','1fmwxlebnl1xdq',false,false)"/>
+                            </td>
+                            <td align="center" id="sgkhzmtPDF1fmwxlebnl1xdq" style="width:17px">
+                                <img src="images/pdf_h.gif" title="Hizmet Dökümünü PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkHizmetGoruntule('10mwxliqyg143l','1fmwxlebnl1xdq',false,false)"/>
+                            </td>
+                            
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            
+
+            <tr id="row1fmwxlebnl1xdt" class="blKG" title="SGK Bildirimleri Listesi">
+                <td align="center">10/2026-10/2026 </td>
+                <td align="left">Asıl, TÜM SİG.KOLLARI/YABNC UYR, 05510-Say.Kan.MYO, 10 / 2026, 01011143980033000, Yasal süresinde verilme</td>
+                <td>
+                    <table>
+                        <tr>
+                            <td id="durumDetay1fmwxlebnl1xdt">
+                                
+                                <img src="images/ok.gif"/>
+                                &nbsp;Onaylandı
+                            </td>
+                            <td id="durumGuncelle1fmwxlebnl1xdt" align="center" style="width:17px">
+                                
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+
+                <td>
+                    <table>
+                        <tr>
+                            <td align="center" style="width:17px">
+                                
+                            </td>
+                            
+                            
+                            <td align="center" id="sgkthkPDF1fmwxlebnl1xdt" style="width:17px">
+                                <img src="images/pdf_s.gif" title="Tahakkuku PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkTahakkukGoruntule('10mwxliqyg143l','1fmwxlebnl1xdt',false,false)"/>
+                            </td>
+                            <td align="center" id="sgkhzmtPDF1fmwxlebnl1xdt" style="width:17px">
+                                <img src="images/pdf_h.gif" title="Hizmet Dökümünü PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkHizmetGoruntule('10mwxliqyg143l','1fmwxlebnl1xdt',false,false)"/>
+                            </td>
+                            
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            
+
+            <tr id="row1fmwxlebnl1xdx" class="blAG" title="SGK Bildirimleri Listesi">
+                <td align="center">10/2026-10/2026 </td>
+                <td align="left">Asıl, TÜM SİG.KOLLARI/YABNC UYR, 05510-Say.Kan.MYO, 10 / 2026, 01011185874010000, Yasal süresinde verilme</td>
+                <td>
+                    <table>
+                        <tr>
+                            <td id="durumDetay1fmwxlebnl1xdx">
+                                
+                                <img src="images/ok.gif"/>
+                                &nbsp;Onaylandı
+                            </td>
+                            <td id="durumGuncelle1fmwxlebnl1xdx" align="center" style="width:17px">
+                                
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+
+                <td>
+                    <table>
+                        <tr>
+                            <td align="center" style="width:17px">
+                                
+                            </td>
+                            
+                            
+                            <td align="center" id="sgkthkPDF1fmwxlebnl1xdx" style="width:17px">
+                                <img src="images/pdf_s.gif" title="Tahakkuku PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkTahakkukGoruntule('10mwxliqyg143l','1fmwxlebnl1xdx',false,false)"/>
+                            </td>
+                            <td align="center" id="sgkhzmtPDF1fmwxlebnl1xdx" style="width:17px">
+                                <img src="images/pdf_h.gif" title="Hizmet Dökümünü PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkHizmetGoruntule('10mwxliqyg143l','1fmwxlebnl1xdx',false,false)"/>
+                            </td>
+                            
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            
+
+            <tr id="row1fmwxlebnl1xdz" class="blKG" title="SGK Bildirimleri Listesi">
+                <td align="center">10/2026-10/2026 </td>
+                <td align="left">Asıl, TÜM SİG.KOLLARI/YABNC UYR, 05510-Say.Kan.MYO, 10 / 2026, 01011090462052000, Yasal süresinde verilme</td>
+                <td>
+                    <table>
+                        <tr>
+                            <td id="durumDetay1fmwxlebnl1xdz">
+                                
+                                <img src="images/ok.gif"/>
+                                &nbsp;Onaylandı
+                            </td>
+                            <td id="durumGuncelle1fmwxlebnl1xdz" align="center" style="width:17px">
+                                
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+
+                <td>
+                    <table>
+                        <tr>
+                            <td align="center" style="width:17px">
+                                
+                            </td>
+                            
+                            
+                            <td align="center" id="sgkthkPDF1fmwxlebnl1xdz" style="width:17px">
+                                <img src="images/pdf_s.gif" title="Tahakkuku PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkTahakkukGoruntule('10mwxliqyg143l','1fmwxlebnl1xdz',false,false)"/>
+                            </td>
+                            <td align="center" id="sgkhzmtPDF1fmwxlebnl1xdz" style="width:17px">
+                                <img src="images/pdf_h.gif" title="Hizmet Dökümünü PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkHizmetGoruntule('10mwxliqyg143l','1fmwxlebnl1xdz',false,false)"/>
+                            </td>
+                            
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            
+
+            <tr id="row1fmwxlebnl1xe2" class="blAG" title="SGK Bildirimleri Listesi">
+                <td align="center">10/2026-10/2026 </td>
+                <td align="left">Asıl, SOS.GÜV.DES PRİM BİLDİRGE, Kanun türü yoktur, 10 / 2026, 01011298804006000, Yasal süresinde verilme</td>
+                <td>
+                    <table>
+                        <tr>
+                            <td id="durumDetay1fmwxlebnl1xe2">
+                                
+                                <img src="images/ok.gif"/>
+                                &nbsp;Onaylandı
+                            </td>
+                            <td id="durumGuncelle1fmwxlebnl1xe2" align="center" style="width:17px">
+                                
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+
+                <td>
+                    <table>
+                        <tr>
+                            <td align="center" style="width:17px">
+                                
+                            </td>
+                            
+                            
+                            <td align="center" id="sgkthkPDF1fmwxlebnl1xe2" style="width:17px">
+                                <img src="images/pdf_s.gif" title="Tahakkuku PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkTahakkukGoruntule('10mwxliqyg143l','1fmwxlebnl1xe2',false,false)"/>
+                            </td>
+                            <td align="center" id="sgkhzmtPDF1fmwxlebnl1xe2" style="width:17px">
+                                <img src="images/pdf_h.gif" title="Hizmet Dökümünü PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkHizmetGoruntule('10mwxliqyg143l','1fmwxlebnl1xe2',false,false)"/>
+                            </td>
+                            
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            
+
+            <tr id="row1fmwxlebnl1xe4" class="blKG" title="SGK Bildirimleri Listesi">
+                <td align="center">10/2026-10/2026 </td>
+                <td align="left">Asıl, TÜM SİG.KOLLARI/YABNC UYR, 05510-Say.Kan.MYO, 10 / 2026, 01011419384034000, Yasal süresinde verilme</td>
+                <td>
+                    <table>
+                        <tr>
+                            <td id="durumDetay1fmwxlebnl1xe4">
+                                
+                                <img src="images/ok.gif"/>
+                                &nbsp;Onaylandı
+                            </td>
+                            <td id="durumGuncelle1fmwxlebnl1xe4" align="center" style="width:17px">
+                                
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+
+                <td>
+                    <table>
+                        <tr>
+                            <td align="center" style="width:17px">
+                                
+                            </td>
+                            
+                            
+                            <td align="center" id="sgkthkPDF1fmwxlebnl1xe4" style="width:17px">
+                                <img src="images/pdf_s.gif" title="Tahakkuku PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkTahakkukGoruntule('10mwxliqyg143l','1fmwxlebnl1xe4',false,false)"/>
+                            </td>
+                            <td align="center" id="sgkhzmtPDF1fmwxlebnl1xe4" style="width:17px">
+                                <img src="images/pdf_h.gif" title="Hizmet Dökümünü PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkHizmetGoruntule('10mwxliqyg143l','1fmwxlebnl1xe4',false,false)"/>
+                            </td>
+                            
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            
+
+            <tr id="row1fmwxlebnl1xe9" class="blAG" title="SGK Bildirimleri Listesi">
+                <td align="center">10/2026-10/2026 </td>
+                <td align="left">Asıl, TÜM SİG.KOLLARI/YABNC UYR, 05510-Say.Kan.MYO, 10 / 2026, 01011073330025000, Yasal süresinde verilme</td>
+                <td>
+                    <table>
+                        <tr>
+                            <td id="durumDetay1fmwxlebnl1xe9">
+                                
+                                <img src="images/ok.gif"/>
+                                &nbsp;Onaylandı
+                            </td>
+                            <td id="durumGuncelle1fmwxlebnl1xe9" align="center" style="width:17px">
+                                
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+
+                <td>
+                    <table>
+                        <tr>
+                            <td align="center" style="width:17px">
+                                
+                            </td>
+                            
+                            
+                            <td align="center" id="sgkthkPDF1fmwxlebnl1xe9" style="width:17px">
+                                <img src="images/pdf_s.gif" title="Tahakkuku PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkTahakkukGoruntule('10mwxliqyg143l','1fmwxlebnl1xe9',false,false)"/>
+                            </td>
+                            <td align="center" id="sgkhzmtPDF1fmwxlebnl1xe9" style="width:17px">
+                                <img src="images/pdf_h.gif" title="Hizmet Dökümünü PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkHizmetGoruntule('10mwxliqyg143l','1fmwxlebnl1xe9',false,false)"/>
+                            </td>
+                            
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            
+
+            <tr id="row1fmwxlebnl1xec" class="blKG" title="SGK Bildirimleri Listesi">
+                <td align="center">10/2026-10/2026 </td>
+                <td align="left">Asıl, TÜM SİG.KOLLARI/YABNC UYR, 05510-Say.Kan.MYO, 10 / 2026, 01011401125006000, Yasal süresinde verilme</td>
+                <td>
+                    <table>
+                        <tr>
+                            <td id="durumDetay1fmwxlebnl1xec">
+                                
+                                <img src="images/ok.gif"/>
+                                &nbsp;Onaylandı
+                            </td>
+                            <td id="durumGuncelle1fmwxlebnl1xec" align="center" style="width:17px">
+                                
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+
+                <td>
+                    <table>
+                        <tr>
+                            <td align="center" style="width:17px">
+                                
+                            </td>
+                            
+                            
+                            <td align="center" id="sgkthkPDF1fmwxlebnl1xec" style="width:17px">
+                                <img src="images/pdf_s.gif" title="Tahakkuku PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkTahakkukGoruntule('10mwxliqyg143l','1fmwxlebnl1xec',false,false)"/>
+                            </td>
+                            <td align="center" id="sgkhzmtPDF1fmwxlebnl1xec" style="width:17px">
+                                <img src="images/pdf_h.gif" title="Hizmet Dökümünü PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkHizmetGoruntule('10mwxliqyg143l','1fmwxlebnl1xec',false,false)"/>
+                            </td>
+                            
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            
+
+            <tr id="row1fmwxlebnl1xee" class="blAG" title="SGK Bildirimleri Listesi">
+                <td align="center">10/2026-10/2026 </td>
+                <td align="left">Asıl, TÜM SİG.KOLLARI/YABNC UYR, 05510-Say.Kan.MYO, 10 / 2026, 01011114573038000, Yasal süresinde verilme</td>
+                <td>
+                    <table>
+                        <tr>
+                            <td id="durumDetay1fmwxlebnl1xee">
+                                
+                                <img src="images/ok.gif"/>
+                                &nbsp;Onaylandı
+                            </td>
+                            <td id="durumGuncelle1fmwxlebnl1xee" align="center" style="width:17px">
+                                
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+
+                <td>
+                    <table>
+                        <tr>
+                            <td align="center" style="width:17px">
+                                
+                            </td>
+                            
+                            
+                            <td align="center" id="sgkthkPDF1fmwxlebnl1xee" style="width:17px">
+                                <img src="images/pdf_s.gif" title="Tahakkuku PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkTahakkukGoruntule('10mwxliqyg143l','1fmwxlebnl1xee',false,false)"/>
+                            </td>
+                            <td align="center" id="sgkhzmtPDF1fmwxlebnl1xee" style="width:17px">
+                                <img src="images/pdf_h.gif" title="Hizmet Dökümünü PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkHizmetGoruntule('10mwxliqyg143l','1fmwxlebnl1xee',false,false)"/>
+                            </td>
+                            
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            
+
+            <tr id="row1fmwxlebnl1xei" class="blKG" title="SGK Bildirimleri Listesi">
+                <td align="center">10/2026-10/2026 </td>
+                <td align="left">Asıl, TÜM SİG.KOLLARI/YABNC UYR, 05510-Say.Kan.MYO, 10 / 2026, 01011329488007000, Yasal süresinde verilme</td>
+                <td>
+                    <table>
+                        <tr>
+                            <td id="durumDetay1fmwxlebnl1xei">
+                                
+                                <img src="images/ok.gif"/>
+                                &nbsp;Onaylandı
+                            </td>
+                            <td id="durumGuncelle1fmwxlebnl1xei" align="center" style="width:17px">
+                                
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+
+                <td>
+                    <table>
+                        <tr>
+                            <td align="center" style="width:17px">
+                                
+                            </td>
+                            
+                            
+                            <td align="center" id="sgkthkPDF1fmwxlebnl1xei" style="width:17px">
+                                <img src="images/pdf_s.gif" title="Tahakkuku PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkTahakkukGoruntule('10mwxliqyg143l','1fmwxlebnl1xei',false,false)"/>
+                            </td>
+                            <td align="center" id="sgkhzmtPDF1fmwxlebnl1xei" style="width:17px">
+                                <img src="images/pdf_h.gif" title="Hizmet Dökümünü PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkHizmetGoruntule('10mwxliqyg143l','1fmwxlebnl1xei',false,false)"/>
+                            </td>
+                            
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            
+
+            <tr id="row1fmwxlebnl1xel" class="blAG" title="SGK Bildirimleri Listesi">
+                <td align="center">10/2026-10/2026 </td>
+                <td align="left">Asıl, TÜM SİG.KOLLARI/YABNC UYR, 05510-Say.Kan.MYO, 10 / 2026, 01011090977080000, Yasal süresinde verilme</td>
+                <td>
+                    <table>
+                        <tr>
+                            <td id="durumDetay1fmwxlebnl1xel">
+                                
+                                <img src="images/ok.gif"/>
+                                &nbsp;Onaylandı
+                            </td>
+                            <td id="durumGuncelle1fmwxlebnl1xel" align="center" style="width:17px">
+                                
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+
+                <td>
+                    <table>
+                        <tr>
+                            <td align="center" style="width:17px">
+                                
+                            </td>
+                            
+                            
+                            <td align="center" id="sgkthkPDF1fmwxlebnl1xel" style="width:17px">
+                                <img src="images/pdf_s.gif" title="Tahakkuku PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkTahakkukGoruntule('10mwxliqyg143l','1fmwxlebnl1xel',false,false)"/>
+                            </td>
+                            <td align="center" id="sgkhzmtPDF1fmwxlebnl1xel" style="width:17px">
+                                <img src="images/pdf_h.gif" title="Hizmet Dökümünü PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkHizmetGoruntule('10mwxliqyg143l','1fmwxlebnl1xel',false,false)"/>
+                            </td>
+                            
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            
+
+            <tr id="row1fmwxlebnl1xen" class="blKG" title="SGK Bildirimleri Listesi">
+                <td align="center">10/2026-10/2026 </td>
+                <td align="left">Asıl, TÜM SİG.KOLLARI/YABNC UYR, 05510-Say.Kan.MYO, 10 / 2026, 01011442824007000, Yasal süresinde verilme</td>
+                <td>
+                    <table>
+                        <tr>
+                            <td id="durumDetay1fmwxlebnl1xen">
+                                
+                                <img src="images/ok.gif"/>
+                                &nbsp;Onaylandı
+                            </td>
+                            <td id="durumGuncelle1fmwxlebnl1xen" align="center" style="width:17px">
+                                
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+
+                <td>
+                    <table>
+                        <tr>
+                            <td align="center" style="width:17px">
+                                
+                            </td>
+                            
+                            
+                            <td align="center" id="sgkthkPDF1fmwxlebnl1xen" style="width:17px">
+                                <img src="images/pdf_s.gif" title="Tahakkuku PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkTahakkukGoruntule('10mwxliqyg143l','1fmwxlebnl1xen',false,false)"/>
+                            </td>
+                            <td align="center" id="sgkhzmtPDF1fmwxlebnl1xen" style="width:17px">
+                                <img src="images/pdf_h.gif" title="Hizmet Dökümünü PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkHizmetGoruntule('10mwxliqyg143l','1fmwxlebnl1xen',false,false)"/>
+                            </td>
+                            
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            
+
+            <tr id="row1fmwxlebnl1xeq" class="blAG" title="SGK Bildirimleri Listesi">
+                <td align="center">10/2026-10/2026 </td>
+                <td align="left">Asıl, TÜM SİG.KOLLARI/YABNC UYR, 05510-Say.Kan.MYO, 10 / 2026, 01011094736043000, Yasal süresinde verilme</td>
+                <td>
+                    <table>
+                        <tr>
+                            <td id="durumDetay1fmwxlebnl1xeq">
+                                
+                                <img src="images/ok.gif"/>
+                                &nbsp;Onaylandı
+                            </td>
+                            <td id="durumGuncelle1fmwxlebnl1xeq" align="center" style="width:17px">
+                                
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+
+                <td>
+                    <table>
+                        <tr>
+                            <td align="center" style="width:17px">
+                                
+                            </td>
+                            
+                            
+                            <td align="center" id="sgkthkPDF1fmwxlebnl1xeq" style="width:17px">
+                                <img src="images/pdf_s.gif" title="Tahakkuku PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkTahakkukGoruntule('10mwxliqyg143l','1fmwxlebnl1xeq',false,false)"/>
+                            </td>
+                            <td align="center" id="sgkhzmtPDF1fmwxlebnl1xeq" style="width:17px">
+                                <img src="images/pdf_h.gif" title="Hizmet Dökümünü PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkHizmetGoruntule('10mwxliqyg143l','1fmwxlebnl1xeq',false,false)"/>
+                            </td>
+                            
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            
+
+            <tr id="row1fmwxlebnl1xes" class="blKG" title="SGK Bildirimleri Listesi">
+                <td align="center">10/2026-10/2026 </td>
+                <td align="left">Asıl, TÜM SİG.KOLLARI/YABNC UYR, 05510-Say.Kan.MYO, 10 / 2026, 01011041301053000, Yasal süresinde verilme</td>
+                <td>
+                    <table>
+                        <tr>
+                            <td id="durumDetay1fmwxlebnl1xes">
+                                
+                                <img src="images/ok.gif"/>
+                                &nbsp;Onaylandı
+                            </td>
+                            <td id="durumGuncelle1fmwxlebnl1xes" align="center" style="width:17px">
+                                
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+
+                <td>
+                    <table>
+                        <tr>
+                            <td align="center" style="width:17px">
+                                
+                            </td>
+                            
+                            
+                            <td align="center" id="sgkthkPDF1fmwxlebnl1xes" style="width:17px">
+                                <img src="images/pdf_s.gif" title="Tahakkuku PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkTahakkukGoruntule('10mwxliqyg143l','1fmwxlebnl1xes',false,false)"/>
+                            </td>
+                            <td align="center" id="sgkhzmtPDF1fmwxlebnl1xes" style="width:17px">
+                                <img src="images/pdf_h.gif" title="Hizmet Dökümünü PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkHizmetGoruntule('10mwxliqyg143l','1fmwxlebnl1xes',false,false)"/>
+                            </td>
+                            
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            
+
+            <tr id="row1fmwxlebnl1xeu" class="blAG" title="SGK Bildirimleri Listesi">
+                <td align="center">10/2026-10/2026 </td>
+                <td align="left">Asıl, TÜM SİG.KOLLARI/YABNC UYR, 05510-Say.Kan.MYO, 10 / 2026, 01011067764043000, Yasal süresinde verilme</td>
+                <td>
+                    <table>
+                        <tr>
+                            <td id="durumDetay1fmwxlebnl1xeu">
+                                
+                                <img src="images/ok.gif"/>
+                                &nbsp;Onaylandı
+                            </td>
+                            <td id="durumGuncelle1fmwxlebnl1xeu" align="center" style="width:17px">
+                                
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+
+                <td>
+                    <table>
+                        <tr>
+                            <td align="center" style="width:17px">
+                                
+                            </td>
+                            
+                            
+                            <td align="center" id="sgkthkPDF1fmwxlebnl1xeu" style="width:17px">
+                                <img src="images/pdf_s.gif" title="Tahakkuku PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkTahakkukGoruntule('10mwxliqyg143l','1fmwxlebnl1xeu',false,false)"/>
+                            </td>
+                            <td align="center" id="sgkhzmtPDF1fmwxlebnl1xeu" style="width:17px">
+                                <img src="images/pdf_h.gif" title="Hizmet Dökümünü PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkHizmetGoruntule('10mwxliqyg143l','1fmwxlebnl1xeu',false,false)"/>
+                            </td>
+                            
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            
+
+            <tr id="row1fmwxlebnl1xez" class="blKG" title="SGK Bildirimleri Listesi">
+                <td align="center">10/2026-10/2026 </td>
+                <td align="left">Asıl, TÜM SİG.KOLLARI/YABNC UYR, 05510-Say.Kan.MYO, 10 / 2026, 01011048608037000, Yasal süresinde verilme</td>
+                <td>
+                    <table>
+                        <tr>
+                            <td id="durumDetay1fmwxlebnl1xez">
+                                
+                                <img src="images/ok.gif"/>
+                                &nbsp;Onaylandı
+                            </td>
+                            <td id="durumGuncelle1fmwxlebnl1xez" align="center" style="width:17px">
+                                
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+
+                <td>
+                    <table>
+                        <tr>
+                            <td align="center" style="width:17px">
+                                
+                            </td>
+                            
+                            
+                            <td align="center" id="sgkthkPDF1fmwxlebnl1xez" style="width:17px">
+                                <img src="images/pdf_s.gif" title="Tahakkuku PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkTahakkukGoruntule('10mwxliqyg143l','1fmwxlebnl1xez',false,false)"/>
+                            </td>
+                            <td align="center" id="sgkhzmtPDF1fmwxlebnl1xez" style="width:17px">
+                                <img src="images/pdf_h.gif" title="Hizmet Dökümünü PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkHizmetGoruntule('10mwxliqyg143l','1fmwxlebnl1xez',false,false)"/>
+                            </td>
+                            
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            
+
+            <tr id="row1fmwxlebnl1xf1" class="blAG" title="SGK Bildirimleri Listesi">
+                <td align="center">10/2026-10/2026 </td>
+                <td align="left">Asıl, TÜM SİG.KOLLARI/YABNC UYR, 05510-Say.Kan.MYO, 10 / 2026, 01011167113055000, Yasal süresinde verilme</td>
+                <td>
+                    <table>
+                        <tr>
+                            <td id="durumDetay1fmwxlebnl1xf1">
+                                
+                                <img src="images/ok.gif"/>
+                                &nbsp;Onaylandı
+                            </td>
+                            <td id="durumGuncelle1fmwxlebnl1xf1" align="center" style="width:17px">
+                                
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+
+                <td>
+                    <table>
+                        <tr>
+                            <td align="center" style="width:17px">
+                                
+                            </td>
+                            
+                            
+                            <td align="center" id="sgkthkPDF1fmwxlebnl1xf1" style="width:17px">
+                                <img src="images/pdf_s.gif" title="Tahakkuku PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkTahakkukGoruntule('10mwxliqyg143l','1fmwxlebnl1xf1',false,false)"/>
+                            </td>
+                            <td align="center" id="sgkhzmtPDF1fmwxlebnl1xf1" style="width:17px">
+                                <img src="images/pdf_h.gif" title="Hizmet Dökümünü PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkHizmetGoruntule('10mwxliqyg143l','1fmwxlebnl1xf1',false,false)"/>
+                            </td>
+                            
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            
+
+            <tr id="row1fmwxlebnl1xf3" class="blKG" title="SGK Bildirimleri Listesi">
+                <td align="center">10/2026-10/2026 </td>
+                <td align="left">Asıl, TÜM SİG.KOLLARI/YABNC UYR, 05510-Say.Kan.MYO, 10 / 2026, 01011091980054000, Yasal süresinde verilme</td>
+                <td>
+                    <table>
+                        <tr>
+                            <td id="durumDetay1fmwxlebnl1xf3">
+                                
+                                <img src="images/ok.gif"/>
+                                &nbsp;Onaylandı
+                            </td>
+                            <td id="durumGuncelle1fmwxlebnl1xf3" align="center" style="width:17px">
+                                
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+
+                <td>
+                    <table>
+                        <tr>
+                            <td align="center" style="width:17px">
+                                
+                            </td>
+                            
+                            
+                            <td align="center" id="sgkthkPDF1fmwxlebnl1xf3" style="width:17px">
+                                <img src="images/pdf_s.gif" title="Tahakkuku PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkTahakkukGoruntule('10mwxliqyg143l','1fmwxlebnl1xf3',false,false)"/>
+                            </td>
+                            <td align="center" id="sgkhzmtPDF1fmwxlebnl1xf3" style="width:17px">
+                                <img src="images/pdf_h.gif" title="Hizmet Dökümünü PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkHizmetGoruntule('10mwxliqyg143l','1fmwxlebnl1xf3',false,false)"/>
+                            </td>
+                            
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            
+
+            <tr id="row1fmwxlebnl1xf5" class="blAG" title="SGK Bildirimleri Listesi">
+                <td align="center">10/2026-10/2026 </td>
+                <td align="left">Asıl, TÜM SİG.KOLLARI/YABNC UYR, 05510-Say.Kan.MYO, 10 / 2026, 01011303034007000, Yasal süresinde verilme</td>
+                <td>
+                    <table>
+                        <tr>
+                            <td id="durumDetay1fmwxlebnl1xf5">
+                                
+                                <img src="images/ok.gif"/>
+                                &nbsp;Onaylandı
+                            </td>
+                            <td id="durumGuncelle1fmwxlebnl1xf5" align="center" style="width:17px">
+                                
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+
+                <td>
+                    <table>
+                        <tr>
+                            <td align="center" style="width:17px">
+                                
+                            </td>
+                            
+                            
+                            <td align="center" id="sgkthkPDF1fmwxlebnl1xf5" style="width:17px">
+                                <img src="images/pdf_s.gif" title="Tahakkuku PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkTahakkukGoruntule('10mwxliqyg143l','1fmwxlebnl1xf5',false,false)"/>
+                            </td>
+                            <td align="center" id="sgkhzmtPDF1fmwxlebnl1xf5" style="width:17px">
+                                <img src="images/pdf_h.gif" title="Hizmet Dökümünü PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkHizmetGoruntule('10mwxliqyg143l','1fmwxlebnl1xf5',false,false)"/>
+                            </td>
+                            
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            
+
+            <tr id="row1fmwxlebnl1xf7" class="blKG" title="SGK Bildirimleri Listesi">
+                <td align="center">10/2026-10/2026 </td>
+                <td align="left">Asıl, TÜM SİG.KOLLARI/YABNC UYR, 05510-Say.Kan.MYO, 10 / 2026, 01011298804006000, Yasal süresinde verilme</td>
+                <td>
+                    <table>
+                        <tr>
+                            <td id="durumDetay1fmwxlebnl1xf7">
+                                
+                                <img src="images/ok.gif"/>
+                                &nbsp;Onaylandı
+                            </td>
+                            <td id="durumGuncelle1fmwxlebnl1xf7" align="center" style="width:17px">
+                                
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+
+                <td>
+                    <table>
+                        <tr>
+                            <td align="center" style="width:17px">
+                                
+                            </td>
+                            
+                            
+                            <td align="center" id="sgkthkPDF1fmwxlebnl1xf7" style="width:17px">
+                                <img src="images/pdf_s.gif" title="Tahakkuku PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkTahakkukGoruntule('10mwxliqyg143l','1fmwxlebnl1xf7',false,false)"/>
+                            </td>
+                            <td align="center" id="sgkhzmtPDF1fmwxlebnl1xf7" style="width:17px">
+                                <img src="images/pdf_h.gif" title="Hizmet Dökümünü PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkHizmetGoruntule('10mwxliqyg143l','1fmwxlebnl1xf7',false,false)"/>
+                            </td>
+                            
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            
+
+            <tr id="row1fmwxlebnl1xf9" class="blAG" title="SGK Bildirimleri Listesi">
+                <td align="center">10/2026-10/2026 </td>
+                <td align="left">Asıl, TÜM SİG.KOLLARI/YABNC UYR, 05510-Say.Kan.MYO, 10 / 2026, 01011178212041000, Yasal süresinde verilme</td>
+                <td>
+                    <table>
+                        <tr>
+                            <td id="durumDetay1fmwxlebnl1xf9">
+                                
+                                <img src="images/ok.gif"/>
+                                &nbsp;Onaylandı
+                            </td>
+                            <td id="durumGuncelle1fmwxlebnl1xf9" align="center" style="width:17px">
+                                
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+
+                <td>
+                    <table>
+                        <tr>
+                            <td align="center" style="width:17px">
+                                
+                            </td>
+                            
+                            
+                            <td align="center" id="sgkthkPDF1fmwxlebnl1xf9" style="width:17px">
+                                <img src="images/pdf_s.gif" title="Tahakkuku PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkTahakkukGoruntule('10mwxliqyg143l','1fmwxlebnl1xf9',false,false)"/>
+                            </td>
+                            <td align="center" id="sgkhzmtPDF1fmwxlebnl1xf9" style="width:17px">
+                                <img src="images/pdf_h.gif" title="Hizmet Dökümünü PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkHizmetGoruntule('10mwxliqyg143l','1fmwxlebnl1xf9',false,false)"/>
+                            </td>
+                            
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            
+
+            <tr id="row1fmwxlebnl1xfd" class="blKG" title="SGK Bildirimleri Listesi">
+                <td align="center">10/2026-10/2026 </td>
+                <td align="left">Asıl, SOS.GÜV.DES PRİM BİLDİRGE, Kanun türü yoktur, 10 / 2026, 07071237319034000, Yasal süresinde verilme</td>
+                <td>
+                    <table>
+                        <tr>
+                            <td id="durumDetay1fmwxlebnl1xfd">
+                                
+                                <img src="images/ok.gif"/>
+                                &nbsp;Onaylandı
+                            </td>
+                            <td id="durumGuncelle1fmwxlebnl1xfd" align="center" style="width:17px">
+                                
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+
+                <td>
+                    <table>
+                        <tr>
+                            <td align="center" style="width:17px">
+                                
+                            </td>
+                            
+                            
+                            <td align="center" id="sgkthkPDF1fmwxlebnl1xfd" style="width:17px">
+                                <img src="images/pdf_s.gif" title="Tahakkuku PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkTahakkukGoruntule('10mwxliqyg143l','1fmwxlebnl1xfd',false,false)"/>
+                            </td>
+                            <td align="center" id="sgkhzmtPDF1fmwxlebnl1xfd" style="width:17px">
+                                <img src="images/pdf_h.gif" title="Hizmet Dökümünü PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkHizmetGoruntule('10mwxliqyg143l','1fmwxlebnl1xfd',false,false)"/>
+                            </td>
+                            
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            
+
+            <tr id="row1fmwxlebnl1xfh" class="blAG" title="SGK Bildirimleri Listesi">
+                <td align="center">10/2026-10/2026 </td>
+                <td align="left">Asıl, TÜM SİG.KOLLARI/YABNC UYR, 05510-Say.Kan.MYO, 10 / 2026, 01011457921007000, Yasal süresinde verilme</td>
+                <td>
+                    <table>
+                        <tr>
+                            <td id="durumDetay1fmwxlebnl1xfh">
+                                
+                                <img src="images/ok.gif"/>
+                                &nbsp;Onaylandı
+                            </td>
+                            <td id="durumGuncelle1fmwxlebnl1xfh" align="center" style="width:17px">
+                                
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+
+                <td>
+                    <table>
+                        <tr>
+                            <td align="center" style="width:17px">
+                                
+                            </td>
+                            
+                            
+                            <td align="center" id="sgkthkPDF1fmwxlebnl1xfh" style="width:17px">
+                                <img src="images/pdf_s.gif" title="Tahakkuku PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkTahakkukGoruntule('10mwxliqyg143l','1fmwxlebnl1xfh',false,false)"/>
+                            </td>
+                            <td align="center" id="sgkhzmtPDF1fmwxlebnl1xfh" style="width:17px">
+                                <img src="images/pdf_h.gif" title="Hizmet Dökümünü PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkHizmetGoruntule('10mwxliqyg143l','1fmwxlebnl1xfh',false,false)"/>
+                            </td>
+                            
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            
+
+            <tr id="row1fmwxlebnl1xfk" class="blKG" title="SGK Bildirimleri Listesi">
+                <td align="center">10/2026-10/2026 </td>
+                <td align="left">Asıl, TÜM SİG.KOLLARI/YABNC UYR, 05510-Say.Kan.MYO, 10 / 2026, 01011045653032000, Yasal süresinde verilme</td>
+                <td>
+                    <table>
+                        <tr>
+                            <td id="durumDetay1fmwxlebnl1xfk">
+                                
+                                <img src="images/ok.gif"/>
+                                &nbsp;Onaylandı
+                            </td>
+                            <td id="durumGuncelle1fmwxlebnl1xfk" align="center" style="width:17px">
+                                
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+
+                <td>
+                    <table>
+                        <tr>
+                            <td align="center" style="width:17px">
+                                
+                            </td>
+                            
+                            
+                            <td align="center" id="sgkthkPDF1fmwxlebnl1xfk" style="width:17px">
+                                <img src="images/pdf_s.gif" title="Tahakkuku PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkTahakkukGoruntule('10mwxliqyg143l','1fmwxlebnl1xfk',false,false)"/>
+                            </td>
+                            <td align="center" id="sgkhzmtPDF1fmwxlebnl1xfk" style="width:17px">
+                                <img src="images/pdf_h.gif" title="Hizmet Dökümünü PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkHizmetGoruntule('10mwxliqyg143l','1fmwxlebnl1xfk',false,false)"/>
+                            </td>
+                            
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            
+
+            <tr id="row1fmwxlebnl1xfm" class="blAG" title="SGK Bildirimleri Listesi">
+                <td align="center">10/2026-10/2026 </td>
+                <td align="left">Asıl, TÜM SİG.KOLLARI/YABNC UYR, 05510-Say.Kan.MYO, 10 / 2026, 01011200929009000, Yasal süresinde verilme</td>
+                <td>
+                    <table>
+                        <tr>
+                            <td id="durumDetay1fmwxlebnl1xfm">
+                                
+                                <img src="images/ok.gif"/>
+                                &nbsp;Onaylandı
+                            </td>
+                            <td id="durumGuncelle1fmwxlebnl1xfm" align="center" style="width:17px">
+                                
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+
+                <td>
+                    <table>
+                        <tr>
+                            <td align="center" style="width:17px">
+                                
+                            </td>
+                            
+                            
+                            <td align="center" id="sgkthkPDF1fmwxlebnl1xfm" style="width:17px">
+                                <img src="images/pdf_s.gif" title="Tahakkuku PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkTahakkukGoruntule('10mwxliqyg143l','1fmwxlebnl1xfm',false,false)"/>
+                            </td>
+                            <td align="center" id="sgkhzmtPDF1fmwxlebnl1xfm" style="width:17px">
+                                <img src="images/pdf_h.gif" title="Hizmet Dökümünü PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkHizmetGoruntule('10mwxliqyg143l','1fmwxlebnl1xfm',false,false)"/>
+                            </td>
+                            
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            
+
+            <tr id="row1fmwxlebnl1xfp" class="blKG" title="SGK Bildirimleri Listesi">
+                <td align="center">10/2026-10/2026 </td>
+                <td align="left">Asıl, SOS.GÜV.DES PRİM BİLDİRGE, Kanun türü yoktur, 10 / 2026, 01011365398007000, Yasal süresinde verilme</td>
+                <td>
+                    <table>
+                        <tr>
+                            <td id="durumDetay1fmwxlebnl1xfp">
+                                
+                                <img src="images/ok.gif"/>
+                                &nbsp;Onaylandı
+                            </td>
+                            <td id="durumGuncelle1fmwxlebnl1xfp" align="center" style="width:17px">
+                                
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+
+                <td>
+                    <table>
+                        <tr>
+                            <td align="center" style="width:17px">
+                                
+                            </td>
+                            
+                            
+                            <td align="center" id="sgkthkPDF1fmwxlebnl1xfp" style="width:17px">
+                                <img src="images/pdf_s.gif" title="Tahakkuku PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkTahakkukGoruntule('10mwxliqyg143l','1fmwxlebnl1xfp',false,false)"/>
+                            </td>
+                            <td align="center" id="sgkhzmtPDF1fmwxlebnl1xfp" style="width:17px">
+                                <img src="images/pdf_h.gif" title="Hizmet Dökümünü PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkHizmetGoruntule('10mwxliqyg143l','1fmwxlebnl1xfp',false,false)"/>
+                            </td>
+                            
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            
+
+            <tr id="row1fmwxlebnl1xfr" class="blAG" title="SGK Bildirimleri Listesi">
+                <td align="center">10/2026-10/2026 </td>
+                <td align="left">Asıl, SOS.GÜV.DES PRİM BİLDİRGE, Kanun türü yoktur, 10 / 2026, 01011401125006000, Yasal süresinde verilme</td>
+                <td>
+                    <table>
+                        <tr>
+                            <td id="durumDetay1fmwxlebnl1xfr">
+                                
+                                <img src="images/ok.gif"/>
+                                &nbsp;Onaylandı
+                            </td>
+                            <td id="durumGuncelle1fmwxlebnl1xfr" align="center" style="width:17px">
+                                
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+
+                <td>
+                    <table>
+                        <tr>
+                            <td align="center" style="width:17px">
+                                
+                            </td>
+                            
+                            
+                            <td align="center" id="sgkthkPDF1fmwxlebnl1xfr" style="width:17px">
+                                <img src="images/pdf_s.gif" title="Tahakkuku PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkTahakkukGoruntule('10mwxliqyg143l','1fmwxlebnl1xfr',false,false)"/>
+                            </td>
+                            <td align="center" id="sgkhzmtPDF1fmwxlebnl1xfr" style="width:17px">
+                                <img src="images/pdf_h.gif" title="Hizmet Dökümünü PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkHizmetGoruntule('10mwxliqyg143l','1fmwxlebnl1xfr',false,false)"/>
+                            </td>
+                            
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            
+
+            <tr id="row1fmwxlebnl1xft" class="blKG" title="SGK Bildirimleri Listesi">
+                <td align="center">10/2026-10/2026 </td>
+                <td align="left">Asıl, TÜM SİG.KOLLARI/YABNC UYR, 05510-Say.Kan.MYO, 10 / 2026, 01011018019029000, Yasal süresinde verilme</td>
+                <td>
+                    <table>
+                        <tr>
+                            <td id="durumDetay1fmwxlebnl1xft">
+                                
+                                <img src="images/ok.gif"/>
+                                &nbsp;Onaylandı
+                            </td>
+                            <td id="durumGuncelle1fmwxlebnl1xft" align="center" style="width:17px">
+                                
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+
+                <td>
+                    <table>
+                        <tr>
+                            <td align="center" style="width:17px">
+                                
+                            </td>
+                            
+                            
+                            <td align="center" id="sgkthkPDF1fmwxlebnl1xft" style="width:17px">
+                                <img src="images/pdf_s.gif" title="Tahakkuku PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkTahakkukGoruntule('10mwxliqyg143l','1fmwxlebnl1xft',false,false)"/>
+                            </td>
+                            <td align="center" id="sgkhzmtPDF1fmwxlebnl1xft" style="width:17px">
+                                <img src="images/pdf_h.gif" title="Hizmet Dökümünü PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkHizmetGoruntule('10mwxliqyg143l','1fmwxlebnl1xft',false,false)"/>
+                            </td>
+                            
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            
+
+            <tr id="row1fmwxlebnl1xfw" class="blAG" title="SGK Bildirimleri Listesi">
+                <td align="center">10/2026-10/2026 </td>
+                <td align="left">Asıl, TÜM SİG.KOLLARI/YABNC UYR, 05510-Say.Kan.MYO, 10 / 2026, 01011359518007000, Yasal süresinde verilme</td>
+                <td>
+                    <table>
+                        <tr>
+                            <td id="durumDetay1fmwxlebnl1xfw">
+                                
+                                <img src="images/ok.gif"/>
+                                &nbsp;Onaylandı
+                            </td>
+                            <td id="durumGuncelle1fmwxlebnl1xfw" align="center" style="width:17px">
+                                
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+
+                <td>
+                    <table>
+                        <tr>
+                            <td align="center" style="width:17px">
+                                
+                            </td>
+                            
+                            
+                            <td align="center" id="sgkthkPDF1fmwxlebnl1xfw" style="width:17px">
+                                <img src="images/pdf_s.gif" title="Tahakkuku PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkTahakkukGoruntule('10mwxliqyg143l','1fmwxlebnl1xfw',false,false)"/>
+                            </td>
+                            <td align="center" id="sgkhzmtPDF1fmwxlebnl1xfw" style="width:17px">
+                                <img src="images/pdf_h.gif" title="Hizmet Dökümünü PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkHizmetGoruntule('10mwxliqyg143l','1fmwxlebnl1xfw',false,false)"/>
+                            </td>
+                            
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            
+
+            <tr id="row1fmwxlebnl1xfy" class="blKG" title="SGK Bildirimleri Listesi">
+                <td align="center">10/2026-10/2026 </td>
+                <td align="left">Asıl, TÜM SİG.KOLLARI/YABNC UYR, 14857-%100 Engelli Teşviği, 10 / 2026, 01011588948035000, Yasal süresinde verilme</td>
+                <td>
+                    <table>
+                        <tr>
+                            <td id="durumDetay1fmwxlebnl1xfy">
+                                
+                                <img src="images/ok.gif"/>
+                                &nbsp;Onaylandı
+                            </td>
+                            <td id="durumGuncelle1fmwxlebnl1xfy" align="center" style="width:17px">
+                                
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+
+                <td>
+                    <table>
+                        <tr>
+                            <td align="center" style="width:17px">
+                                
+                            </td>
+                            
+                            
+                            <td align="center" id="sgkthkPDF1fmwxlebnl1xfy" style="width:17px">
+                                <img src="images/pdf_s.gif" title="Tahakkuku PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkTahakkukGoruntule('10mwxliqyg143l','1fmwxlebnl1xfy',false,false)"/>
+                            </td>
+                            <td align="center" id="sgkhzmtPDF1fmwxlebnl1xfy" style="width:17px">
+                                <img src="images/pdf_h.gif" title="Hizmet Dökümünü PDF Formatında görüntülemek için tıklayınız." style="cursor:pointer" onclick="sgkHizmetGoruntule('10mwxliqyg143l','1fmwxlebnl1xfy',false,false)"/>
+                            </td>
+                            
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            
+        </table>
+
+        </br>
+        
+    </center>
+    
+
+</form>
+<div id="bynGoruntu_detay_alani" style="margin-top:2px;height:440px;border:1px solid #B9B9B9;"></div>
+<script>
+    function hataliThk_Onay(beyannameOid){
+        loadAJAXUsingPOST('dispatch', 'bynGoruntu_detay_alani', 'cmd=HATALITAHAKKUKSAYISI&o='+beyannameOid);
+    }
+    function hataliThk_OzelOnay(beyannameOid){
+        loadAJAXUsingPOST('dispatch', 'bynGoruntu_detay_alani', 'cmd=HATALITAHAKKUKSAYISIOZEL&oz='+beyannameOid);
+    }
+    function mesajButtonClick(oid){
+        /*
+        document.getElementById("tahakkukTable").style.fontWeight = "normal";
+
+        var len = document.getElementById("row" + oid).cells.length;
+        for(var i = 0 ; i < len; i ++){
+            document.getElementById("row" + oid).cells[i].style.fontWeight = "bold";
+        }
+        */
+        loadAJAXUsingPOST('dispatch', 'bynGoruntu_detay_alani', 'cmd=THKESASBILGISGKMESAJLISTESI&thkEsasOid='+oid);
+
+    }
+    function durumGuncelleButonClick(oid,durum){
+        loadAJAXUsingPOST('dispatch', 'bynGoruntu_detay_alani', 'cmd=THKSONDURUMSGK&tahakkukOid='+oid+'&thkdurum='+durum);
+    }
+    function sgkManuelTahakkukOnay(beyannameOid){
+        loadAJAXUsingPOST('dispatch', 'bynGoruntu_detay_alani', 'cmd=MUHSGKMANUELONAYGONDER&beyannameOid='+beyannameOid);
+    }
+    function sgkManuelTahakkukIptal(beyannameOid){
+        loadAJAXUsingPOST('dispatch', 'bynGoruntu_detay_alani', 'cmd=MUHSGKMANUELIPTALGONDER&beyannameOid='+beyannameOid);
+    }
+    function sgkManuelTahakkukKontrol(beyannameOid){
+        loadAJAXUsingPOST('dispatch', 'bynGoruntu_detay_alani', 'cmd=MUHSGKMANUELKONTROLGONDER&beyannameOid='+beyannameOid);
+    }
+    
+    
+        
+    
+</script>
+        
+    </HTMLCONTENT>
+</SERVICERESULT>

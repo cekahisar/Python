@@ -1,0 +1,19 @@
+# Sanal ortamlar (tüm alt klasörlerdeki)
+**/.venv/
+**/venv/
+**/env/
+
+# Python önbellek ve derleme dosyaları
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Gizli bilgiler ve lokal ayarlar
+**/.env
+*.env
+.vscode/
+.idea/
+
+# Geçici çıktılar ve loglar
+*.log
+*.tmp
